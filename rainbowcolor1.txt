@@ -3,4 +3,4 @@ orange is second color
 yellow is third color
 green is forth color
 blue is fifth color
-
+rainbow is sixth color
